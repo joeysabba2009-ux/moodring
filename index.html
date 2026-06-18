@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mood Ring Vintage — a multi-vendor vintage marketplace in Knoxville's Old Sevier neighborhood. Twenty independent booths with vintage clothing, home decor, accessories, and handmade goods. Open daily at 906 Sevier Ave.">
+  <meta name="theme-color" content="#251840">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://moodringvintage.com/">
+  <meta property="og:title"       content="Mood Ring Vintage | Old Sevier, Knoxville TN">
+  <meta property="og:description" content="Twenty independent vendor booths under one roof — vintage clothing, home decor, accessories, and handmade goods. Open daily in Old Sevier.">
+  <meta property="og:image"       content="https://images.unsplash.com/photo-1503342394128-c104d54dba01?w=1200&q=80">
+  <meta name="twitter:card"       content="summary_large_image">
+
+  <title>Mood Ring Vintage | Old Sevier, Knoxville TN</title>
+
+  <!-- Google Fonts: Fraunces (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== ANNOUNCEMENT BAR ===================== -->
+  <div class="announcement-bar" role="banner" aria-label="Store announcement">
+    Open 7 Days a Week &nbsp;·&nbsp; 20+ Independent Vendors &nbsp;·&nbsp; Old Sevier, Knoxville &nbsp;·&nbsp; New Arrivals Daily
+  </div>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="siteHeader">
+    <nav aria-label="Main navigation">
+      <a href="#top" class="logo" aria-label="Mood Ring Vintage — back to top">
+        <span class="logo-main">Mood Ring</span>
+        <span class="logo-sub">Vintage</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#collections">Shop</a></li>
+        <li><a href="#vendors">Vendors</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top" aria-label="Hero">
+    <p class="hero-eyebrow">Old Sevier &nbsp;·&nbsp; Knoxville, TN</p>
+    <h1>Whatever<br>Your Mood.</h1>
+    <p>Twenty independent vendor booths under one roof — vintage clothing from the 1950s to early 2000s, home decor, accessories, and handmade goods. Open every single day.</p>
+    <div class="hero-cta">
+      <a href="#collections" class="btn btn-light">Explore the Shop</a>
+      <a href="#visit" class="btn btn-outline-light">Find Us</a>
+    </div>
+  </section>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-track">
+      <!-- Duplicated for seamless infinite loop -->
+      <span class="ticker-item">Vintage</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Consignment</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Home Decor</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Accessories</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Handmade</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">20 Vendors</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Open Daily</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Old Sevier</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Knoxville, TN</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Est. 2022</span><span class="ticker-sep">·</span>
+      <!-- Duplicate set -->
+      <span class="ticker-item">Vintage</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Consignment</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Home Decor</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Accessories</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Handmade</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">20 Vendors</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Open Daily</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Old Sevier</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Knoxville, TN</span><span class="ticker-sep">·</span>
+      <span class="ticker-item">Est. 2022</span><span class="ticker-sep">·</span>
+    </div>
+  </div>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="about-grid">
+
+      <div class="about-image-stack" data-animate>
+        <img
+          class="img-main"
+          src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80"
+          alt="Colorful vintage clothing on racks inside Mood Ring Vintage"
+          loading="lazy">
+        <img
+          class="img-accent"
+          src="https://images.unsplash.com/photo-1556306535-38febf6cdbe9?auto=format&fit=crop&w=600&q=80"
+          alt="Vintage accessories and finds at Mood Ring"
+          loading="lazy">
+      </div>
+
+      <div class="about-text">
+        <span class="eyebrow" data-animate>Opened Nov. 2022 &nbsp;·&nbsp; Old Sevier, Knoxville</span>
+        <h2 id="about-heading" data-animate data-delay="1">Twenty Vendors,<br><em>One Home.</em></h2>
+        <p data-animate data-delay="2">Mood Ring Vintage is a multi-vendor marketplace in the heart of Knoxville's Old Sevier neighborhood. Owner Carly Baskette opened the brick-and-mortar in November 2022 to give independent vintage sellers a permanent, welcoming home — and the community showed up.</p>
+        <p data-animate data-delay="2">Step inside and discover twenty uniquely styled vendor booths. Vintage apparel spanning the 1950s through the early 2000s, one-of-a-kind home decor, handmade jewelry, accessories, and more — each booth curated by its own seller, so no two look alike. There's always something new waiting.</p>
+        <a href="#visit" class="btn btn-outline-dark" data-animate data-delay="3">Get Directions</a>
+
+        <div class="about-stats" data-animate data-delay="3">
+          <div class="stat-item">
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Vendors</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">Daily</span>
+            <span class="stat-label">New Arrivals</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">Est. '22</span>
+            <span class="stat-label">Old Sevier</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== COLLECTIONS / GALLERY ===================== -->
+  <section id="collections" class="gallery-section" aria-labelledby="gallery-heading">
+    <div class="section-header" data-animate>
+      <h2 id="gallery-heading">Current Finds</h2>
+      <span class="section-meta">Updated Daily &nbsp;·&nbsp; 906 Sevier Ave</span>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="gallery-filters" role="group" aria-label="Filter by category" data-animate data-delay="1">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="womens">Women's</button>
+      <button class="filter-btn" data-filter="decor">Home Decor</button>
+      <button class="filter-btn" data-filter="accessories">Accessories</button>
+      <button class="filter-btn" data-filter="handmade">Handmade</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid" id="galleryGrid" data-animate data-delay="2">
+
+      <div class="gallery-item" data-category="womens">
+        <img
+          src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80"
+          alt="Vintage women's dresses and clothing"
+          loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-tag">Women's</span>
+          <p class="gallery-label">Vintage Dresses</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="womens">
+        <img
+          src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80"
+          alt="Vintage jackets and outerwear"
+          loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-tag">Women's</span>
+          <p class="gallery-label">Jackets &amp; Coats</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="decor">
+        <img
+          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80"
+          alt="Vintage home decor and furniture"
+          loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-tag">Home Decor</span>
+          <p class="gallery-label">Furniture &amp; Decor</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="accessories">
+        <img
+          src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=800&q=80"
+          alt="Vintage jewelry and accessories"
+          loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-tag">Accessories</span>
+          <p class="gallery-label">Jewelry &amp; Bags</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="handmade">
+        <img
+          src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80"
+          alt="Handmade and artisan goods"
+          loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-tag">Handmade</span>
+          <p class="gallery-label">Artisan Goods</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="accessories">
+        <img
+          src="https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?auto=format&fit=crop&w=800&q=80"
+          alt="Vintage hats, scarves and accessories"
+          loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-tag">Accessories</span>
+          <p class="gallery-label">Hats &amp; Scarves</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section id="vendors" class="bst-section" aria-labelledby="vendors-heading">
+    <div class="bst-inner">
+      <div class="bst-header">
+        <span class="eyebrow" data-animate>The Mood Ring Way</span>
+        <h2 id="vendors-heading" data-animate data-delay="1">Shop. Sell. Discover.</h2>
+        <p data-animate data-delay="2">Twenty independent booths, each curated by hand. Browse, bring in pieces to consign, or join the growing community of Knoxville vintage sellers.</p>
+      </div>
+
+      <div class="bst-grid">
+        <div class="bst-card" data-animate>
+          <span class="card-icon" aria-hidden="true">✦</span>
+          <h3>Shop</h3>
+          <p>Wander through twenty vendor booths, each styled to its own aesthetic — sequins, velvet, dark academia, disco barware, and everything in between. Something new is always waiting.</p>
+        </div>
+        <div class="bst-card" data-animate data-delay="1">
+          <span class="card-icon" aria-hidden="true">◎</span>
+          <h3>Sell</h3>
+          <p>Have vintage pieces to pass on? Reach out about consigning with one of our vendors or inquire about joining our community as a new seller. We have a waitlist for a reason.</p>
+        </div>
+        <div class="bst-card" data-animate data-delay="2">
+          <span class="card-icon" aria-hidden="true">♡</span>
+          <h3>Discover</h3>
+          <p>We host seasonal markets, estate sales, and pop-up events throughout the year. Follow us on Instagram so you never miss what's happening next in Old Sevier.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMMUNITY / SOCIAL ===================== -->
+  <section id="community" class="community-section" aria-labelledby="community-heading">
+    <div class="community-inner">
+      <span class="eyebrow light" data-animate>Stay Connected</span>
+      <h2 id="community-heading" data-animate data-delay="1">Follow the Vibe.</h2>
+      <p data-animate data-delay="2">New arrivals, vendor spotlights, estate sale announcements, and seasonal markets — we post it all to Instagram and Facebook. That one-of-a-kind find won't wait. Follow us and be first.</p>
+      <div class="social-btns" data-animate data-delay="3">
+        <a
+          href="https://www.instagram.com/_moodringvintage/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline-light">
+          Instagram @_moodringvintage
+        </a>
+        <a
+          href="https://www.facebook.com/moodringvintage/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline-light">
+          Facebook
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VISIT & CONTACT ===================== -->
+  <section id="visit" class="visit-section" aria-labelledby="visit-heading">
+    <div class="visit-inner">
+
+      <!-- Info & Map -->
+      <div class="visit-info">
+        <span class="eyebrow" data-animate>Come See Us</span>
+        <h2 id="visit-heading" data-animate data-delay="1">Visit<br>The Shop.</h2>
+
+        <ul class="info-list" data-animate data-delay="2">
+          <li>
+            <span class="info-key">Address</span>
+            <span>906 Sevier Avenue, Unit 112<br>Knoxville, TN 37920<br><small>Old Sevier neighborhood &nbsp;·&nbsp; next to Fly by Night</small></span>
+          </li>
+          <li>
+            <span class="info-key">Hours</span>
+            <span>Mon–Fri: 12PM – 6PM<br>Sat: 12PM – 8PM<br>Sun: 12PM – 6PM</span>
+          </li>
+          <li>
+            <span class="info-key">Phone</span>
+            <span><a href="tel:+18657665999">(865) 766-5999</a></span>
+          </li>
+          <li>
+            <span class="info-key">Parking</span>
+            <span>Private lot parking available on-site. Street parking also available on Sevier Ave.</span>
+          </li>
+        </ul>
+
+        <div class="map-container" data-animate data-delay="3">
+          <!--
+            SETUP REQUIRED: Replace this iframe src with a real Google Maps embed for
+            906 Sevier Ave, Knoxville TN 37920. Go to maps.google.com, search the address,
+            click Share → Embed a map, copy the iframe src URL, and paste it below.
+          -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3232.8!2d-83.9225!3d35.9534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x885c17ef5d17e751%3A0x0!2s906%20Sevier%20Ave%20Unit%20112%2C%20Knoxville%2C%20TN%2037920!5e0!3m2!1sen!2sus!4v1716000000000!5m2!1sen!2sus"
+            title="Mood Ring Vintage location on Google Maps"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-wrap">
+        <h2 data-animate>Get In Touch.</h2>
+        <p data-animate data-delay="1">Ask about specific items you're looking for, upcoming events, becoming a vendor, or anything else — we're happy to help.</p>
+
+        <!--
+          SETUP REQUIRED: Replace YOUR_FORM_ID below with your Formspree endpoint.
+          Sign up free at formspree.io, create a form, and paste the endpoint ID here.
+          Example: action="https://formspree.io/f/xpzgkwrj"
+        -->
+        <form
+          id="contactForm"
+          class="contact-form"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST"
+          novalidate
+          data-animate data-delay="2">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+                autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="your@email.com"
+                required
+                autocomplete="email">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">What's This About?</label>
+            <div class="select-wrap">
+              <select id="subject" name="subject">
+                <option value="">Select a topic…</option>
+                <option value="Item Inquiry">Item Inquiry</option>
+                <option value="Become a Vendor">Become a Vendor</option>
+                <option value="Consign Your Pieces">Consign Your Pieces</option>
+                <option value="Market & Event Info">Market &amp; Event Info</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell us what you're looking for or interested in…"
+              required></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-dark">Send Message</button>
+          </div>
+
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <a href="#top" class="logo footer-logo" aria-label="Mood Ring Vintage — back to top">
+          <span class="logo-main">Mood Ring</span>
+          <span class="logo-sub">Vintage</span>
+        </a>
+        <p>A multi-vendor vintage marketplace in Old Sevier, Knoxville. Twenty independent booths — vintage clothing, home decor, handmade goods, and accessories. Open every day.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer navigation">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#collections">Shop</a></li>
+          <li><a href="#vendors">Vendors</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h4>Find Us</h4>
+        <ul>
+          <li><a href="tel:+18657665999">(865) 766-5999</a></li>
+          <li>906 Sevier Ave, Unit 112</li>
+          <li>Knoxville, TN 37920</li>
+          <li>Mon–Fri &amp; Sun: 12PM–6PM</li>
+          <li>Sat: 12PM–8PM</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Mood Ring Vintage, Knoxville. All rights reserved.</span>
+      <span>Site by a UTK student</span>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" aria-label="Scroll back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
